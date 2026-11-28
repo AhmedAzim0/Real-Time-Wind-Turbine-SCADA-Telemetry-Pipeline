@@ -1,0 +1,3 @@
+paho-mqtt
+confluent-kafka
+apache-flink
