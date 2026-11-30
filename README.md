@@ -95,9 +95,13 @@ Operational: MQTT ingestion, the MQTT-to-Kafka bridge, raw and clean Kafka topic
 Remaining Polish: Verifying that turbine-1min-agg windows are flowing into wind\_farm.aggregations\_1m so the 1-Min Tumbling Window: Capacity Factor (%) chart populates continuously.
 
 ## How to Run the Project
-
+### check first !!
+#### check your ports and networks , because this may cause some errors during the exectution of the project , for example :
+```bash
+Get-Process -Id 6232
+Stop-Process -Id 6232 -Force
+```
 ### **1. Start the Project**
-
 ```bash
 docker compose up -d 
 
