@@ -126,19 +126,19 @@ Now that Mosquitto, Kafka, the bridge, and Flink are all up and listening, open 
 **Terminal 1:**
 
 ```bash
-python Turibne\\\_101\\\_Data\\\_Generator.py
+python Turibne_101_Data_Generator.py
 ```
 
 **Terminal 2:**
 
 ```bash
-python Turibne\\\_102\\\_Data\\\_Generator.py
+python Turibne_102_Data_Generator.py
 ```
 
 **Terminal 3:**
 
 ```bash
-python Turibne\\\_103\\\_Data\\\_Generator.py\\\\
+python Turibne_103_Data_Generator.py
 ```
 
 ### **5. Verify Cleaned Data Flowing in Kafka**
@@ -159,10 +159,10 @@ docker exec redis redis-cli LLEN turbine:T101:recent
 ### **7. Verify MongoDB rs0 Is Archiving Documents**
 
 ```bash
-docker exec mongo-primary mongosh --quiet --eval "db.getSiblingDB('wind\\\_farm').telemetry.countDocuments()"
+docker exec mongo-primary mongosh --quiet --eval "db.getSiblingDB('wind_farm').telemetry.countDocuments()"
 ```
 
-**Verification:** Returns a growing integer document count (> 0), and running `db.getSiblingDB('wind\\\_farm').telemetry.findOne()` displays a cleaned turbine document with ingested\_at.
+**Verification:** Returns a growing integer document count (> 0), and running `db.getSiblingDB('wind_farm').telemetry.findOne()` displays a cleaned turbine document with ingested\_at.
 
 ### **8. Verify the FastAPI Swagger UI and Live Endpoints**
 
