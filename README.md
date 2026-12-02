@@ -116,7 +116,7 @@ docker exec kafka-1 /opt/kafka/bin/kafka-topics.sh --list --bootstrap-server kaf
 ### **3. Start the Flink Cleaner Job**
 
 ```bash
-docker exec -d flink-jobmanager /opt/flink/bin/flink run -d -py /opt/flink/usrlib/turbine\\\_cleaner.py
+docker exec -d flink-jobmanager /opt/flink/bin/flink run -d -py /opt/flink/usrlib/turbine_cleaner.py
 ```
 
 ### **4. Start the Python Turbine Producers**
