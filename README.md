@@ -88,7 +88,7 @@ FastAPI exposes live Redis endpoints, Server-Sent Events (GET /api/stream), Mong
 
 Dash provides KPI cards (including cumulative energy exported since start and 1-minute capacity factor), time-series charts, turbine and time-range controls (live, since\_start, custom), auto-refresh toggle, and a Flink cleaning audit table.
 
-## 3. Current Status
+## 3. Current Status :
 
 Operational: MQTT ingestion, the MQTT-to-Kafka bridge, raw and clean Kafka topics, PyFlink cleaning, Redis and MongoDB rs0 consumers, FastAPI endpoints, and the Dash dashboard (including cumulative energy tracking and time-horizon controls).
 
